@@ -1,6 +1,6 @@
-# Ex.No.  - SIMULATION OF POST PROCESSING IN ADDITIVE MANUFACTURING
+# Ex.No.6.2 - SIMULATION OF POST PROCESSING IN ADDITIVE MANUFACTURING
 
-### DATE: 
+### DATE: 02-12-2026
 
 ## AIM: 
 ### To simulate the post processing of 3d printed parts via support Removal, UV Curing & Heat Treatment.
@@ -46,9 +46,13 @@
 ![123_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/2801d001-e6cd-4b6c-9d5f-712067d3bc3c)
 
 ## Output:
+<img width="1920" height="1080" alt="Screenshot 2026-12-02 160003" src="https://github.com/user-attachments/assets/12a34ba3-73b6-40c1-a3c8-e55000f56de9" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-02 160049" src="https://github.com/user-attachments/assets/d0d63cf3-8bb0-49e8-845a-c34c1f519e49" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-02 162259" src="https://github.com/user-attachments/assets/750cfb26-8578-4644-a6db-0e0028fd3be4" />
 
-### Name:
-### Register Number:
+
+### Name: Shaik saud S
+### Register Number: 26013211
 
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
